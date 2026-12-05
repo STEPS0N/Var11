@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.37314.3 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Common5", "Common5\Common5.csproj", "{0FA7D3BA-9500-4F93-ACE2-DEEF9E63BA00}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Terminal", "Terminal\Terminal.csproj", "{BEB6B5B6-EF75-4D4E-BE16-291B582602DB}"
+EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Parser", "Parser\Parser.csproj", "{F4EBFBDA-536C-4497-88B4-78242A2172C7}"
 EndProject
 Global
@@ -17,6 +19,10 @@ Global
 		{0FA7D3BA-9500-4F93-ACE2-DEEF9E63BA00}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{0FA7D3BA-9500-4F93-ACE2-DEEF9E63BA00}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{0FA7D3BA-9500-4F93-ACE2-DEEF9E63BA00}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BEB6B5B6-EF75-4D4E-BE16-291B582602DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BEB6B5B6-EF75-4D4E-BE16-291B582602DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BEB6B5B6-EF75-4D4E-BE16-291B582602DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BEB6B5B6-EF75-4D4E-BE16-291B582602DB}.Release|Any CPU.Build.0 = Release|Any CPU
 		{F4EBFBDA-536C-4497-88B4-78242A2172C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{F4EBFBDA-536C-4497-88B4-78242A2172C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F4EBFBDA-536C-4497-88B4-78242A2172C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
